@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Deals For You | DealsForYou_b_</title>
+<style>
+:root{--bg:#f7f7fb;--ink:#171923;--muted:#6b7280;--line:#e8e8ef;--accent:#6d4aff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif}
+header{background:#111827;color:white;padding:28px 18px 24px;text-align:center}.brand{font-weight:900;letter-spacing:1.8px;font-size:clamp(25px,6vw,38px)}.handle{color:#c4b5fd;font-size:13px;margin-top:6px}.tag{color:#d1d5db;font-size:12px;letter-spacing:2px;margin-top:10px}
+main{max-width:900px;margin:auto;padding:20px 15px 45px}.intro{text-align:center;margin:8px 0 20px}.intro h1{font-size:23px;margin:0 0 7px}.intro p{margin:0;color:var(--muted);font-size:14px}
+.searchbox{display:flex;gap:9px;background:white;border:1px solid var(--line);padding:9px;border-radius:15px}.searchbox input{border:0;outline:0;flex:1;min-width:0;font-size:15px;padding:8px}.searchbox button{border:0;background:var(--accent);color:white;border-radius:10px;padding:0 15px;font-weight:700}
+.hint{text-align:center;color:var(--muted);font-size:12px;margin:9px 0 18px}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0 24px}
+.cat{border:1px solid var(--line);background:white;border-radius:13px;padding:13px 7px;text-align:center;font-weight:700;font-size:13px;cursor:pointer}.cat span{display:block;font-size:22px;margin-bottom:5px}.cat.active{border-color:var(--accent);background:#f0edff;color:#4c32c9}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.sectionhead h2{font-size:18px;margin:0}.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:16px}.topline{display:flex;justify-content:space-between;gap:8px;align-items:center}.code{font-size:11px;font-weight:800;color:#563bd5;background:#f0edff;padding:6px 9px;border-radius:30px}.type{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.card h3{font-size:17px;margin:13px 0 5px}.outfit-image{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px;margin:12px 0;background:#f8f8f8}.desc{font-size:13px;color:var(--muted);margin:0 0 14px;line-height:1.5}.links{display:grid;gap:8px}.link{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:#f6f5ff;color:#3926a5;padding:11px 12px;border-radius:10px;font-size:13px;font-weight:700}.link small{font-weight:500;color:#7668b9}
+.soon{background:#f8fafc;color:#64748b;border:1px dashed #cbd5e1;border-radius:10px;padding:12px;font-size:13px}.empty{display:none;text-align:center;background:white;border:1px dashed #d1d5db;padding:25px;border-radius:14px;color:var(--muted);font-size:14px}
+.note{font-size:12px;line-height:1.6;color:var(--muted);margin:24px 3px 0}footer{text-align:center;color:#9ca3af;font-size:11px;padding:18px}@media(max-width:420px){.searchbox button{padding:0 10px}.categories{gap:6px}.cat{font-size:12px}}
+</style></head><body>
+<header><div class="brand">DEALS FOR YOU</div><div class="handle">@DealsForYou_b_</div><div class="tag">FASHION • GADGETS • ACCESSORIES</div></header>
+<main>
+<div class="intro"><h1>Find your favourite deal</h1><p>Search by product name or unique code.</p></div>
+<div class="searchbox"><input id="search" type="search" placeholder="Try F001, F002, shirt, watch..." aria-label="Search products"><button id="clear" type="button">Clear</button></div>
+<div class="hint">Example codes: <b>F001</b> · <b>F002</b> · <b>F003</b> · <b>G001</b> · <b>A001</b></div>
+<div class="categories">
+<button class="cat active" data-category="all"><span>🛍️</span>All</button><button class="cat" data-category="fashion"><span>👕</span>Fashion</button><button class="cat" data-category="gadgets"><span>🎧</span>Gadgets</button><button class="cat" data-category="accessories"><span>⌚</span>Accessories</button>
+</div>
+<div class="sectionhead"><h2>Shop collections</h2><span class="count" id="count">3 collections</span></div>
+<div class="grid" id="products">
+<article class="card" data-category="fashion" data-search="f001 outfit 01 outfit one shirt pant trousers">
+<div class="topline"><span class="code">CODE: F001</span><span class="type">Fashion</span></div><h3>Outfit 01</h3><p class="desc">Shop this outfit's individual pieces below.</p>
+<div class="links"><a class="link" href="https://link.amazon/B03k54c3a" target="_blank" rel="noopener noreferrer">Shirt <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B0duOSomt" target="_blank" rel="noopener noreferrer">Pant <small>View on Amazon ↗</small></a></div></article>
+<article class="card" data-category="fashion" data-search="f002 outfit 02 outfit two t-shirt tshirt tee pant trousers shoes sneakers watch">
+<div class="topline"><span class="code">CODE: F002</span><span class="type">Fashion</span></div><h3>Outfit 02</h3><p class="desc">Shop this outfit's individual pieces below.</p>
+<div class="links"><a class="link" href="https://link.amazon/B07OSKDit" target="_blank" rel="noopener noreferrer">T-Shirt <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B09JfjdLU" target="_blank" rel="noopener noreferrer">Pant <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B08oStqFp" target="_blank" rel="noopener noreferrer">Shoes <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B020RltoJ" target="_blank" rel="noopener noreferrer">Watch <small>View on Amazon ↗</small></a></div></article>
+<article class="card" data-category="fashion" data-search="f003 outfit 03 outfit three t-shirt tshirt tee pant trousers shoes sneakers watch">
+<div class="topline"><span class="code">CODE: F003</span><span class="type">Fashion</span></div><h3>Outfit 03</h3><p class="desc">Shop this outfit's individual pieces below.</p>
+<img class="outfit-image" src="outfit-03.jpg" alt="Outfit 03 combined outfit flat lay">
+<div class="links"><a class="link" href="https://link.amazon/B0569eUwJ" target="_blank" rel="noopener noreferrer">T-Shirt <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B0dXW586T" target="_blank" rel="noopener noreferrer">Pant <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B09jJSWkK" target="_blank" rel="noopener noreferrer">Shoes <small>View on Amazon ↗</small></a><a class="link" href="https://link.amazon/B0gZyFkiq" target="_blank" rel="noopener noreferrer">Watch <small>View on Amazon ↗</small></a></div></article>
+<article class="card" data-category="gadgets" data-search="g001 gadget electronics useful device"><div class="topline"><span class="code">CODE: G001</span><span class="type">Gadgets</span></div><h3>Gadget 01</h3><p class="desc">New gadget recommendation coming soon.</p><div class="soon">Product link will be added soon.</div></article>
+<article class="card" data-category="accessories" data-search="a001 accessories watch chain shoes"><div class="topline"><span class="code">CODE: A001</span><span class="type">Accessories</span></div><h3>Accessory 01</h3><p class="desc">New accessory recommendation coming soon.</p><div class="soon">Product link will be added soon.</div></article>
+</div>
+<div class="empty" id="empty">No matching products found. Check the product name or code.</div>
+<p class="note"><b>Affiliate disclosure:</b> As an Amazon Associate I earn from qualifying purchases. Product availability and prices may change on Amazon.</p>
+</main><footer>© Deals For You · @DealsForYou_b_</footer>
+<script>
+const input=document.getElementById('search'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty'),count=document.getElementById('count');let category='all';
+function update(){const q=input.value.trim().toLowerCase();let visible=0;cards.forEach(card=>{const matchesText=!q||card.dataset.search.includes(q)||card.innerText.toLowerCase().includes(q);const matchesCategory=category==='all'||card.dataset.category===category;const show=matchesText&&matchesCategory;card.style.display=show?'':'none';if(show)visible++;});empty.style.display=visible?'none':'block';count.textContent=visible+' '+(visible===1?'collection':'collections');}
+input.addEventListener('input',update);document.getElementById('clear').addEventListener('click',()=>{input.value='';category='all';document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b.dataset.category==='all'));update();input.focus();});
+document.querySelectorAll('.cat').forEach(button=>button.addEventListener('click',()=>{category=button.dataset.category;document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b===button));update();}));update();
+</script></body></html>
